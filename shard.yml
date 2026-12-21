@@ -1,0 +1,10 @@
+name: ara3556
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Macro Photography Light Calculator — works the light for macro frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3556, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3556:
+    main: src/main.cr
